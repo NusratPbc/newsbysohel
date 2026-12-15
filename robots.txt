@@ -2,3 +2,5 @@ User-agent: *
 Allow: /
 
 Sitemap: https://nusratpbc.github.io/newsbysohel/sitemap.xml
+Sitemap: https://nusratpbc.github.io/newsbysohel/news-sitemap.xml
+Sitemap: https://nusratpbc.github.io/newsbysohel/sitemap-posts-1.xml
